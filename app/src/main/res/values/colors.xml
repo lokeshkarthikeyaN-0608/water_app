@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Oceanic Theme Colors -->
+    <color name="ocean_deep">#002B49</color>
+    <color name="ocean_surface">#006994</color>
+    <color name="ocean_light">#0099CC</color>
+
+    <color name="primaryColor">#0077BE</color>
+    <color name="primaryLightColor">#3399FF</color>
+    <color name="primaryDarkColor">#004466</color>
+
+    <color name="backgroundColor">#002B49</color>
+    <color name="cardBackgroundColor">#CC003344</color> <!-- Semi-transparent dark teal -->
+
+    <color name="accentColor">#00FFF2</color> <!-- Glowing Cyan -->
+    <color name="successColor">#00FF88</color>
+
+    <color name="textColorPrimary">#FFFFFF</color>
+    <color name="textColorSecondary">#B3E5FC</color>
+
+    <color name="secondaryColor">#00B0FF</color>
+</resources>

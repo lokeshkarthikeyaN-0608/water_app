@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Hydromate</string>
+    <string name="last_logged_never">Last logged: Never</string>
+    <string name="setup_daily_goal">Setup Daily Goal</string>
+    <string name="goal_hint">Goal in ml (e.g. 2500)</string>
+    <string name="frequency_hint">Reminder every (hours)</string>
+    <string name="update_settings">Update Settings</string>
+    <string name="default_progress">0 / 2000 ml</string>
+    <string name="add_ml">Add ml</string>
+    <string name="log">Log</string>
+    <string name="reset_progress">Reset Progress</string>
+    <string name="goal_achieved">Goal Achieved! 💧</string>
+</resources>
